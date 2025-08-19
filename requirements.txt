@@ -1,0 +1,9 @@
+langchain
+langgraph
+streamlit
+langchain-groq
+python-dotenv
+pillow
+pytesseract
+pydantic
+pdf2image
